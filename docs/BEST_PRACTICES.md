@@ -48,4 +48,5 @@ How code is written in LifeLine. The safety rules are in [AGENTS.md](../AGENTS.m
 - Make one branch for each requirement, named like `fr-04-create-incident`.
 - Start commit messages with the ID, such as `FR-04: save the first event with the incident`.
 - Never commit secrets. List every setting, without its value, in `.env.example`.
+- Merge only when the checks on GitHub pass.
 - Before merging, be able to explain every changed line.
