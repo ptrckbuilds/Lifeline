@@ -1,7 +1,5 @@
 # Decisions
 
-On 28 December 2026 Prateek asked Claude to answer the open planning choices. Entries D-01 to D-17 were therefore **chosen by Claude at Prateek's request**. To reverse one, change its status and add a new entry that says why.
-
 Statuses: Proposed, Agreed, Rejected, Replaced.
 
 ## Changes from the v1 PRD
